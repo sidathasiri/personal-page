@@ -44,6 +44,26 @@
   <meta name="twitter:image" content="{{ .Site.BaseURL }}images/profile.png" />
   {{ end }}
 
+  {{ if and .IsPage (eq .Section "post") }}
+  {{ "<!-- Article details for search engines -->" | safeHTML }}
+  <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}" />
+  <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}" />
+  {{ $image := .Params.image | default "images/profile.png" | absURL }}
+  {{ $author := dict "@type" "Person" "name" .Site.Params.author "url" .Site.BaseURL }}
+  {{ $article := dict
+    "@context" "https://schema.org"
+    "@type" "BlogPosting"
+    "headline" .Title
+    "description" (.Params.description | default .Site.Params.description)
+    "image" (slice $image)
+    "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+    "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+    "author" $author
+    "mainEntityOfPage" .Permalink
+  }}
+  <script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
+  {{ end }}
+
   <meta name="google-site-verification" content="Os0XiJ_IsnKUGbMIAetAT8jRKYr8ty87olW3V1P0ia4" />
 
   {{ "<!-- plugins -->" | safeHTML }}

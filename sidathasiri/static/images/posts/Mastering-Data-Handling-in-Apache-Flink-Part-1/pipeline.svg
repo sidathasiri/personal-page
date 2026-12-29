@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" width="1000" height="450" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e293b"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker></defs>
+<rect width="1000" height="450" fill="#ffffff"/>
+<rect x="196" y="24" width="572" height="402" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="482" y="408" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle">Flink job</text>
+<rect x="20" y="120.0" width="140" height="60" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="90.0" y="147" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">orders</text>
+<text x="90.0" y="166" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="middle">Kafka</text>
+<rect x="20" y="260.0" width="140" height="60" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="90.0" y="287" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">customers</text>
+<text x="90.0" y="306" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="middle">PostgreSQL table</text>
+<rect x="20" y="335.0" width="140" height="60" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="90.0" y="362" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">payments</text>
+<text x="90.0" y="381" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="middle">Kafka</text>
+<rect x="214" y="120.0" width="106" height="60" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="267.0" y="155" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Validate</text>
+<rect x="350" y="120.0" width="118" height="60" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="409.0" y="155" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Deduplicate</text>
+<rect x="498" y="120.0" width="96" height="60" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="546.0" y="155" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Enrich</text>
+<rect x="626" y="120.0" width="124" height="60" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="688.0" y="147" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Revenue</text>
+<text x="688.0" y="166" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="middle">1-minute windows</text>
+<rect x="626" y="260.0" width="124" height="60" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="688.0" y="287" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Fraud rules</text>
+<text x="688.0" y="306" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="middle">match payments</text>
+<rect x="820" y="32.0" width="164" height="60" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="902.0" y="59" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Dead letters</text>
+<text x="902.0" y="78" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="middle">malformed records</text>
+<rect x="820" y="120.0" width="164" height="60" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="902.0" y="147" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Revenue</text>
+<text x="902.0" y="166" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="middle">data lake</text>
+<rect x="820" y="192.0" width="164" height="60" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="902.0" y="219" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Late events</text>
+<text x="902.0" y="238" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="middle">for reconciliation</text>
+<rect x="820" y="260.0" width="164" height="60" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="902.0" y="287" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Alerts</text>
+<text x="902.0" y="306" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="middle">Kafka</text>
+<path d="M160 150 H214" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M320 150 H350" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M468 150 H498" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M594 150 H626" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M440 180 V228 H688 V260" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M546 180 V290 H160" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)" stroke-dasharray="6 5"/>
+<text x="350" y="280" font-size="13" font-weight="500" fill="#64748b" text-anchor="middle">look up customer</text>
+<path d="M160 365 H688 V320" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M267 120 V62 H820" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#r)" stroke-dasharray="6 5"/>
+<path d="M750 143 H820" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M750 166 H785 V222 H820" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<path d="M750 290 H820" fill="none" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/>
+</svg>
